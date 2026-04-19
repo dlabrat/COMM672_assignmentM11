@@ -239,7 +239,7 @@ body.home {
     margin-bottom: 50px;
 }
 .contact-container address {
-    width: 30%;
+    width: 50%;
 }
 .contact-container .form-container {
     width: 70%;
@@ -472,22 +472,11 @@ footer img {
         grid-column: span 1;
     }
 }
-/*     @font-face {
-        font-family: 'Raleway';
-        src: url('fonts/Raleway/static/Raleway-Medium.ttf') format('ttf');
-        font-weight: normal;
-        font-style: normal;
-    }
-        @font-face {
-        font-family: 'NamumMyeogjo';
-        src: url('fonts/nanum-myeongjo-v31-latin/nanum-myeongjo-v31-latin-regular.woff2') format('woff2');
-        font-weight: normal;
-        font-style: normal;
-    } */
-    body, ul, ol {
+
+body, ul, ol {
            font-family: 'Raleway', sans-serif;
     }
-    h1, h2 {
+h1, h2 {
         font-family: 'Nanum Myeongjo';
     }
 .if-cal {
@@ -500,4 +489,13 @@ footer img {
 if-map {
     display: flex;
     flex-direction: column;
+}
+if-vid {
+    display: flex;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+}
+.overvw  {
+    display: flex;
+    flex-direction: row;
 }
